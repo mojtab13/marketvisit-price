@@ -1,0 +1,10 @@
+{
+  "updated": "2026-12-06",
+  "plans": {
+    "6m": 600000,
+    "1y": 900000,
+    "life": 1500000
+  },
+  "ref_discount_percent": 20,
+  "message": ""
+}
